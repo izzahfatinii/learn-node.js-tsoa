@@ -1,17 +1,28 @@
-# Rapidzpay TSOA
+# Express.js & TSOA Microservice Template
 
 This is a template for creating new microservices with Express.js and TypeScript.
+
+## Tech Stack
+
+- Node.js
+- Express.js
+- TypeScript
+- TSOA
+- Prisma ORM
+- Jest
+- ESLint
 
 ## NodeJS Configuration
 
 - NodeJS Version: 20.17.0 (LTS)
 - NPM Version: 10.8.2
-  Please check your nodeJS and npm version. If they are older versions, please update them using this confluence file: https://rapidz.atlassian.net/wiki/spaces/RPZ/pages/1810661445/Node.js
 
 ## Features
 
 - TypeScript setup for type safety
 - Express server with middleware configuration
+- RESTful API development with TSOA
+- Prisma ORM for database access
 - Environment variable management with dotenv
 - Centralized error handling
 - Rate limiting
