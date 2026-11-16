@@ -103,6 +103,10 @@ Run the application in development mode:
 ```
 npm run dev
 ```
+or in Windows
+```
+npm run dev:cross
+```
 
 To run the application in development mode with live reload:
 

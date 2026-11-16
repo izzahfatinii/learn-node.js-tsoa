@@ -6,6 +6,7 @@
   "scripts": {
     "start": "NODE_ENV=production node dist/server.js",
     "dev": "NODE_ENV=development ts-node-dev --respawn --transpile-only src/server.ts",
+    "dev:cross": "cross-env NODE_ENV=development ts-node-dev --respawn --transpile-only src/server.ts",
     "dev:watch": "concurrently \"npm run dev\" \"npm run live-reload\"",
     "local": "NODE_ENV=local ts-node-dev --respawn --transpile-only src/server.ts",
     "build": "yarn tsoa && tsc",
@@ -45,6 +46,7 @@
     "@typescript-eslint/eslint-plugin": "^8.3.0",
     "@typescript-eslint/parser": "^8.3.0",
     "concurrently": "^9.0.1",
+    "cross-env": "^10.1.0",
     "eslint": "^9.9.1",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-prettier": "^5.2.1",
